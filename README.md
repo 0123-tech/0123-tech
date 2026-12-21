@@ -4,7 +4,7 @@ Software Engineering student at UC Irvine. I build full-stack products and ship 
 
 ## Projects
 
-**[TeamUp](https://teamup.college)**: matches UCI students into project teams by skills that complement each other, not just who they already know. React and TypeScript, Vercel Functions, Postgres, and an iOS app via Capacitor. Launching winter 2027.
+**[TeamUp](https://teamup.college)** · [code](https://github.com/0123-tech/teamup): matches UCI students into project teams by skills that complement each other, not just who they already know. React and TypeScript, Vercel Functions, Postgres, and an iOS app via Capacitor. Launching winter 2027.
 
 **[Pulse War Room](https://pulsewarroom.com)** · [code](https://github.com/0123-tech/pulse-warroom): a live dashboard for markets, breaking news and geopolitical signals, with AI briefs from Claude. Node.js and Express, Clerk auth, Stripe subscriptions, Supabase.
 
